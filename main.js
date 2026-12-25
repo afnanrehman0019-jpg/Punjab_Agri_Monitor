@@ -70,7 +70,7 @@ async function loadNDVI() {
         status.textContent = "● LOADING NDVI...";
 
         const response = await fetch(
-            "assets/Punjab_NDVI_2025_2026.tif"
+            "Punjab_NDVI_2025_2026.tif"
         );
 
         if (!response.ok) {
@@ -122,7 +122,7 @@ async function loadNDVI() {
 async function loadBoundary() {
 
     const response = await fetch(
-        "data/Punjab_Boundary.geojson"
+        "Punjab_Boundary.geojson"
     );
 
     if (!response.ok) {
