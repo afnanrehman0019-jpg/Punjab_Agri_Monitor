@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Punjab Agricultural Monitoring System</title>
+
+    <meta name="description"
+          content="Satellite-based agricultural land and vegetation monitoring across Punjab, Pakistan.">
+
+    <!-- Leaflet CSS -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="brand">
+            <div class="brand-icon">🌿</div>
+            <div>
+                <h2>Punjab Agri Monitor</h2>
+                <p>Satellite-Based Agricultural Monitoring</p>
+            </div>
+        </div>
+
+        <div class="header-tag">
+            REMOTE SENSING & GIS
+        </div>
+    </header>
+
+    <!-- INTRODUCTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="eyebrow">AGRICULTURAL INTELLIGENCE</span>
+
+            <h1>Agricultural Land & Crop Monitoring</h1>
+
+            <p>
+                Monitoring vegetation distribution and agricultural
+                conditions across Punjab, Pakistan using Sentinel-2
+                satellite imagery and NDVI analysis.
+            </p>
+
+            <div class="hero-tags">
+                <span>📡 Sentinel-2</span>
+                <span>🌱 NDVI Analysis</span>
+                <span>📍 Punjab, Pakistan</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main class="container">
+
+        <!-- PROJECT INFORMATION -->
+        <section class="section-heading">
+            <div>
+                <span class="eyebrow">SPATIAL VISUALIZATION</span>
+                <h2>Interactive Vegetation Map</h2>
+                <p>
+                    Explore the spatial distribution of vegetation
+                    across Punjab.
+                </p>
+            </div>
+
+            <div class="date-tag">
+                October 2025 – March 2026
+            </div>
+        </section>
+
+        <!-- MAP -->
+        <section class="map-card">
+
+            <div class="map-heading">
+                <div>
+                    <h3>Punjab NDVI Map</h3>
+                    <p>Normalized Difference Vegetation Index</p>
+                </div>
+
+                <span class="map-status">
+                    ● ANALYSIS MAP
+                </span>
+            </div>
+
+            <div id="map"></div>
+
+            <div class="map-footer">
+                <span>Source: Sentinel-2 Surface Reflectance Harmonized</span>
+                <span>Processing: Google Earth Engine</span>
+            </div>
+
+        </section>
+
+        <!-- NDVI EXPLANATION -->
+        <section class="info-section">
+
+            <div class="info-card">
+                <div class="info-icon">🌱</div>
+                <h3>What is NDVI?</h3>
+                <p>
+                    NDVI is a vegetation index calculated using
+                    near-infrared and red satellite bands. It helps
+                    identify vegetation density and assess
+                    vegetation conditions.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">🛰️</div>
+                <h3>Satellite Data</h3>
+                <p>
+                    Sentinel-2 multispectral satellite imagery
+                    provides the red and near-infrared bands
+                    required for NDVI calculation.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">📊</div>
+                <h3>Spatial Analysis</h3>
+                <p>
+                    The resulting NDVI map illustrates variations
+                    in vegetation density and supports agricultural
+                    land monitoring.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- METHODOLOGY -->
+        <section class="methodology">
+
+            <span class="eyebrow">METHODOLOGY</span>
+            <h2>NDVI Calculation</h2>
+
+            <div class="formula">
+                NDVI = (NIR - RED) / (NIR + RED)
+            </div>
+
+            <p>
+                For Sentinel-2 imagery, Band 8 represents
+                Near Infrared (NIR), while Band 4 represents
+                Red reflectance.
+            </p>
+
+        </section>
+
+        <!-- INTERPRETATION -->
+        <section class="interpretation">
+
+            <span class="eyebrow">RESULTS & INTERPRETATION</span>
+            <h2>Vegetation Distribution in Punjab</h2>
+
+            <p>
+                The NDVI visualization represents variations
+                in vegetation conditions across Punjab.
+                Higher positive NDVI values generally indicate
+                denser vegetation, whereas lower values may
+                represent sparse vegetation, bare soil or
+                built-up surfaces.
+            </p>
+
+            <p>
+                The analysis demonstrates the potential of
+                satellite remote sensing for agricultural
+                monitoring and vegetation assessment over
+                large geographical areas.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <h3>Punjab Agricultural Monitoring System</h3>
+        <p>
+            Developed using Leaflet.js, JavaScript and
+            Google Earth Engine.
+        </p>
+        <p>Remote Sensing & GIS Project | 2026</p>
+    </footer>
+
+    <!-- JAVASCRIPT LIBRARIES -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Projection support -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/proj4js/2.9.0/proj4.js"></script>
+
+    <!-- GeoTIFF processing -->
+    <script src="https://unpkg.com/georaster/dist/georaster.browser.bundle.min.js"></script>
+
+    <!-- GeoTIFF Leaflet layer -->
+    <script src="https://unpkg.com/georaster-layer-for-leaflet/dist/georaster-layer-for-leaflet.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>
